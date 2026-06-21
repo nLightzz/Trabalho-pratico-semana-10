@@ -1,66 +1,103 @@
 {
-  "team": {
-    "name": "Lua Rust Team",
-    "description": "Equipe profissional de Rust"
-  },
-
-  "destaques": [
+  "usuarios": [
     {
       "id": 1,
-      "nome": "XingLing",
-      "descricao": "Líder principal da equipe",
-      "foto": "https://via.placeholder.com/800x400"
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador .Lua",
+      "email": "admin@lua.gg",
+      "admin": true
     },
     {
       "id": 2,
-      "nome": "nLightz",
-      "descricao": "Especialista em PvP",
-      "foto": "https://via.placeholder.com/800x400"
-    },
-    {
-      "id": 3,
-      "nome": "Ezao",
-      "descricao": "Farm e logística",
-      "foto": "https://via.placeholder.com/800x400"
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuário Comum",
+      "email": "user@lua.gg",
+      "admin": false
     }
   ],
 
-  "jogadores": [
+  "players": [
     {
       "id": 1,
-      "nome": "XingLing",
-      "cargo": "Founder",
-      "idade": 24,
-      "horas": 9000,
-      "descricao": "Fundador da Lua Rust Team",
-      "foto": "https://via.placeholder.com/300"
+      "nome": "nLightz",
+      "cargo": "Fundador",
+      "idade": 25,
+      "pais": "Brasil",
+      "descricao": "Fundador da organização .Lua e líder estratégico da equipe.",
+      "imagem": "https://picsum.photos/500/300?random=1",
+      "kills": 520,
+      "vitorias": 68,
+      "horasRust": 12000,
+      "destaque": true
     },
     {
       "id": 2,
-      "nome": "nLightz",
-      "cargo": "Founder",
-      "idade": 22,
-      "horas": 7000,
-      "descricao": "Especialista em combate",
-      "foto": "https://via.placeholder.com/300"
+      "nome": "XingLing",
+      "cargo": "Fundador",
+      "idade": 24,
+      "pais": "Brasil",
+      "descricao": "Especialista em construção de bases e gerenciamento de recursos.",
+      "imagem": "https://picsum.photos/500/300?random=2",
+      "kills": 470,
+      "vitorias": 62,
+      "horasRust": 9800,
+      "destaque": true
     },
     {
       "id": 3,
       "nome": "Ezao",
-      "cargo": "Founder",
-      "idade": 23,
-      "horas": 6500,
-      "descricao": "Responsável por logística",
-      "foto": "https://via.placeholder.com/300"
+      "cargo": "Fundador",
+      "idade": 27,
+      "pais": "Brasil",
+      "descricao": "Responsável pelas operações ofensivas da equipe.",
+      "imagem": "https://picsum.photos/500/300?random=3",
+      "kills": 610,
+      "vitorias": 74,
+      "horasRust": 14000,
+      "destaque": true
     },
     {
       "id": 4,
       "nome": "TK",
-      "cargo": "Founder",
-      "idade": 25,
-      "horas": 8000,
-      "descricao": "Estratégia e liderança",
-      "foto": "https://via.placeholder.com/300"
+      "cargo": "Fundador",
+      "idade": 26,
+      "pais": "Brasil",
+      "descricao": "Veterano da equipe e referência em combate PvP.",
+      "imagem": "https://picsum.photos/500/300?random=4",
+      "kills": 550,
+      "vitorias": 70,
+      "horasRust": 13500,
+      "destaque": true
+    },
+    {
+      "id": 5,
+      "nome": "Shadow",
+      "cargo": "Atirador",
+      "idade": 23,
+      "pais": "Brasil",
+      "descricao": "Especialista em combate de longa distância.",
+      "imagem": "https://picsum.photos/500/300?random=5",
+      "kills": 420,
+      "vitorias": 51,
+      "horasRust": 8200,
+      "destaque": false
+    },
+    {
+      "id": 6,
+      "nome": "Ghost",
+      "cargo": "Raider",
+      "idade": 22,
+      "pais": "Brasil",
+      "descricao": "Especialista em invasões e ataques coordenados.",
+      "imagem": "https://picsum.photos/500/300?random=6",
+      "kills": 398,
+      "vitorias": 49,
+      "horasRust": 7600,
+      "destaque": false
     }
-  ]
+  ],
+
+  "favoritos": []
 }

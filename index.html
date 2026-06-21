@@ -1,43 +1,133 @@
-
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
-    <title>Lua Rust Team</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>.Lua Team</title>
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+```
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+```
+
 </head>
 
 <body>
 
-<header class="bg-success text-white text-center p-4">
-    <h1>Lua Rust Team</h1>
-    <p>Equipe Profissional de Rust</p>
+```
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+            <img src="assets/img/logo-lua.png" width="50">
+            .Lua Team
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item d-none" id="menuCadastro">
+                    <a class="nav-link" href="cadastro_itens.html">
+                        Cadastro
+                    </a>
+                </li>
+
+                <li class="nav-item d-none" id="menuFavoritos">
+                    <a class="nav-link" href="favoritos.html">
+                        Favoritos
+                    </a>
+                </li>
+
+                <li class="nav-item" id="menuLogin">
+                    <a class="nav-link" href="login.html">
+                        Login
+                    </a>
+                </li>
+
+                <li class="nav-item d-none" id="menuLogout">
+                    <a class="nav-link text-warning"
+                       href="#"
+                       onclick="logout()">
+                        Logout
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+<!-- BANNER -->
+
+<header class="hero text-center">
+
+    <div class="container">
+
+        <h1 class="display-4">
+            Equipe Profissional .Lua
+        </h1>
+
+        <p class="lead">
+            Domine o Rust ao lado dos melhores jogadores.
+        </p>
+
+    </div>
+
 </header>
 
-<div class="container mt-4">
+<!-- CARROSSEL -->
 
-    <h2>Destaques</h2>
+<section class="container my-5">
 
-    <div id="carouselDestaques" class="carousel slide">
+    <h2 class="text-center mb-4">
+        Jogadores em Destaque
+    </h2>
 
-        <div class="carousel-inner" id="carousel-content"></div>
+    <div id="carouselDestaques"
+         class="carousel slide"
+         data-bs-ride="carousel">
+
+        <div class="carousel-inner"
+             id="carouselContainer">
+
+        </div>
 
         <button class="carousel-control-prev"
-            type="button"
-            data-bs-target="#carouselDestaques"
-            data-bs-slide="prev">
+                type="button"
+                data-bs-target="#carouselDestaques"
+                data-bs-slide="prev">
 
             <span class="carousel-control-prev-icon"></span>
 
         </button>
 
         <button class="carousel-control-next"
-            type="button"
-            data-bs-target="#carouselDestaques"
-            data-bs-slide="next">
+                type="button"
+                data-bs-target="#carouselDestaques"
+                data-bs-slide="next">
 
             <span class="carousel-control-next-icon"></span>
 
@@ -45,33 +135,136 @@
 
     </div>
 
-    <hr>
+</section>
 
-    <h2>Membros da Equipe</h2>
+<!-- PESQUISA -->
 
-    <div class="row" id="cards-container"></div>
+<section class="container">
 
-    <hr>
+    <div class="row">
 
-    <section class="text-center">
+        <div class="col-md-8 mx-auto">
 
-        <h2>Sobre o Desenvolvedor</h2>
+            <input
+                type="text"
+                id="campoPesquisa"
+                class="form-control"
+                placeholder="Pesquisar jogador...">
 
-        <p>
-            Desenvolvido por Eduardo de Almeida Avelar
-        </p>
+        </div>
 
-        <p>
-            Engenharia Elétrica - CEFET-MG
-        </p>
+    </div>
 
-    </section>
+</section>
 
-</div>
+<!-- CARDS -->
 
-<script src="js/app.js"></script>
+<section class="container my-5">
+
+    <div class="row"
+         id="playersContainer">
+
+    </div>
+
+</section>
+
+<!-- GRÁFICO -->
+
+<section class="container my-5">
+
+    <h2 class="text-center mb-4">
+        Estatísticas da Equipe
+    </h2>
+
+    <canvas id="graficoPlayers"></canvas>
+
+</section>
+
+<!-- FUNDADORES -->
+
+<section class="container my-5">
+
+    <h2 class="text-center mb-4">
+        Fundadores da Organização
+    </h2>
+
+    <div class="row text-center">
+
+        <div class="col-md-3">
+            <h4>nLightz</h4>
+            <p>Fundador e Líder</p>
+        </div>
+
+        <div class="col-md-3">
+            <h4>XingLing</h4>
+            <p>Fundador</p>
+        </div>
+
+        <div class="col-md-3">
+            <h4>Ezao</h4>
+            <p>Fundador</p>
+        </div>
+
+        <div class="col-md-3">
+            <h4>TK</h4>
+            <p>Fundador</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- AUTOR -->
+
+<section class="container my-5">
+
+    <div class="card">
+
+        <div class="card-body">
+
+            <h3>
+                Sobre o Autor
+            </h3>
+
+            <p>
+                <strong>Nome:</strong> Luiz Fabel
+            </p>
+
+            <p>
+                <strong>Curso:</strong> Engenharia de Software
+            </p>
+
+            <p>
+                Projeto desenvolvido para a disciplina de Desenvolvimento Web utilizando HTML, CSS, JavaScript e JSON Server.
+            </p>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/nLightzz"
+                   target="_blank">
+                    github.com/nLightzz
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RODAPÉ -->
+
+<footer class="bg-dark text-white text-center p-4">
+
+    © 2026 .Lua Team
+
+</footer>
+
+<script src="app.js"></script>
+<link rel="stylesheet" href="style.css">
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+```
 
 </body>
 

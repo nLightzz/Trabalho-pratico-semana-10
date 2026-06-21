@@ -1,0 +1,412 @@
+/* ==========================
+   .Lua Team - Estilos Gerais
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background: #f4fdf6;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #1b1b1b;
+}
+
+
+/* ==========================
+        NAVBAR
+========================== */
+
+.navbar {
+    background: linear-gradient(
+        90deg,
+        #0b6623,
+        #16a34a
+    ) !important;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.navbar-brand img {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+
+/* ==========================
+        HERO
+========================== */
+
+.hero {
+
+    height: 350px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    background:
+    linear-gradient(
+        rgba(0,60,20,0.8),
+        rgba(0,20,10,0.8)
+    ),
+    url("https://images.unsplash.com/photo-1542751371-adc38448a05e")
+    center/cover;
+
+
+}
+
+
+.hero h1 {
+
+    font-weight: 800;
+    text-shadow:
+    0 3px 10px black;
+
+}
+
+
+
+.hero p {
+
+    font-size: 20px;
+
+}
+
+
+
+/* ==========================
+       CARDS PLAYERS
+========================== */
+
+
+.player-card {
+
+    height: 100%;
+
+    border: none;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    background:white;
+
+    transition:
+    transform .3s,
+    box-shadow .3s;
+
+
+}
+
+
+
+.player-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+    0 15px 30px rgba(0,0,0,.2);
+
+}
+
+
+
+.player-card img {
+
+    height: 220px;
+
+    width:100%;
+
+    object-fit:cover;
+
+}
+
+
+
+.player-card .card-title {
+
+    color:#0b6623;
+
+    font-weight:800;
+
+}
+
+
+
+/* ==========================
+       BOTÕES
+========================== */
+
+
+.btn-success {
+
+    background:#0b6623;
+
+    border:none;
+
+}
+
+
+
+.btn-success:hover {
+
+    background:#064d18;
+
+}
+
+
+
+/* ==========================
+       PESQUISA
+========================== */
+
+
+#campoPesquisa {
+
+    border-radius:25px;
+
+    padding:15px;
+
+    border:2px solid #16a34a;
+
+}
+
+
+
+/* ==========================
+       CARROSSEL
+========================== */
+
+
+.carousel-item img {
+
+    height:400px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+}
+
+
+
+.carousel-caption {
+
+    background:
+    rgba(0,0,0,.6);
+
+    border-radius:15px;
+
+}
+
+
+
+/* ==========================
+       GRAFICO
+========================== */
+
+
+canvas {
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.15);
+
+}
+
+
+
+/* ==========================
+       FUNDADORES
+========================== */
+
+
+.founder-card {
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    transition:.3s;
+
+}
+
+
+
+.founder-card:hover {
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* ==========================
+       FOOTER
+========================== */
+
+
+footer {
+
+    margin-top:50px;
+
+}
+
+
+
+/* ==========================
+       LOGIN / FORMULÁRIOS
+========================== */
+
+
+.form-container {
+
+    max-width:500px;
+
+    margin:80px auto;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.15);
+
+}
+
+
+
+.form-container h2 {
+
+    color:#0b6623;
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+
+
+input,
+select,
+textarea {
+
+    border-radius:10px !important;
+
+}
+
+
+
+/* ==========================
+       DETALHES
+========================== */
+
+
+.details-card {
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:30px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.15);
+
+}
+
+
+.details-card img {
+
+    max-height:400px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+}
+
+
+
+/* ==========================
+       FAVORITOS
+========================== */
+
+
+.favorite {
+
+    color:#16a34a;
+
+    cursor:pointer;
+
+    font-size:25px;
+
+}
+
+
+
+.favorite:hover {
+
+    color:#0b6623;
+
+}
+
+
+
+/* ==========================
+       MOBILE
+========================== */
+
+
+@media(max-width:768px){
+
+
+.hero {
+
+    height:300px;
+
+    text-align:center;
+
+}
+
+
+.hero h1 {
+
+    font-size:35px;
+
+}
+
+
+.carousel-item img {
+
+    height:250px;
+
+}
+
+
+}

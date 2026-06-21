@@ -1,0 +1,21 @@
+{
+"name": "lua-esports",
+"version": "1.0.0",
+"description": "Projeto .Lua Team - Trabalho Prático 2",
+"main": "server.js",
+"scripts": {
+"start": "json-server --watch db.json --port 3000",
+"server": "json-server --watch db.json --port 3000"
+},
+"keywords": [
+"json-server",
+"rust",
+"lua-team",
+"esports"
+],
+"author": "Luiz Fabel",
+"license": "MIT",
+"dependencies": {
+"json-server": "^1.0.0-beta.3"
+}
+}
